@@ -1,0 +1,16 @@
+# OS metadata
+.DS_Store
+desktop.ini
+
+# Large video file (>100 MB GitHub limit: Week 10/RIP routing .mp4 is 549 MB)
+*.mp4
+
+# Compiled C++ binaries
+14_leaky_bucket/leaky_bucket
+15_tcp_file_transfer/tcp_server
+15_tcp_file_transfer/tcp_client
+16_udp_file_transfer/udp_server
+16_udp_file_transfer/udp_client
+17_crc_ccitt/crc_ccitt
+*.out
+*.exe
